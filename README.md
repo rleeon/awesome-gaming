@@ -128,3 +128,4 @@ Contributions are welcome, but please read the [rules](CONTRIBUTING.md) first. O
 - [SteamDB](https://steamdb.info/) ![Community][community] ![Free][free] - Tool for tracking Steam prices, game data and sales (2013).
 - [ProtonDB](https://www.protondb.com/) ![Community][community] ![Free][free] - Community database of reports on how well Windows games run with Proton (2018).
 - [r/SteamDeck](https://www.reddit.com/r/SteamDeck/) ![Community][community] ![Free][free] - Community for Valve's handheld and its gaming ecosystem (2021).
+- [Fable Game Map](https://fablegamemap.com/) ![Community][community] ![Free][free] - Unofficial interactive map and guide to the Fable series, covering every named region of the 2027 game plus classic Fable II maps and walkthroughs (2026).
