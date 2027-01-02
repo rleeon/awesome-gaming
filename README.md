@@ -119,6 +119,7 @@ Contributions are welcome, but please read the [rules](CONTRIBUTING.md) first. O
 - [raylib](https://github.com/raysan5/raylib) ![Open Source][os] ![Free][free] - Simple C library for prototyping and making games across platforms (2013).
 - [Godot](https://github.com/godotengine/godot) ![Open Source][os] ![Free][free] - Free and open source game engine for 2D and 3D games (2014).
 - [Bevy](https://github.com/bevyengine/bevy) ![Open Source][os] ![Free][free] - Data-driven game engine built in Rust (2020).
+- [Space3d](https://github.com/SpaceCorps/Space3d) ![Open Source][os] ![Free][free] - Build 3D games in Rust and test player movement one tick at a time (2026).
 
 ## Communities and Resources
 
